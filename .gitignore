@@ -3,3 +3,7 @@
 *.pyc
 __pycache__/
 .vscode/
+nouvelle-cle
+nouvelle-cle.pub
+*.pem
+nouvelle-cle*
