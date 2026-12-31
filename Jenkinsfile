@@ -4,7 +4,7 @@ pipeline {
         IMAGE_NAME = 'webapp'
         IMAGE_TAG = 'v1'
         DOCKER_PASSWORD = credentials('docker-password')
-        DOCKER_USERNAME = 'ladjikaramoko'
+        DOCKER_USERNAME = 'ladji225'
         TEST_PORT = '8081'
         HOST_PORT = '80'
         CONTAINER_PORT = '8080'
